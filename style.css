@@ -667,13 +667,16 @@ h2 {
   }
 }
 .visit-details .button-light {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: inline-flex !important;
+  grid-column: 1 / -1;
+  justify-self: start;
   visibility: visible;
   opacity: 1;
-  width: fit-content;
-  max-width: 100%;
+  min-height: 48px;
+  padding: 12px 21px;
+  color: var(--green);
+  background: var(--cream);
+  text-decoration: none;
   position: relative;
-  z-index: 2;
+  z-index: 5;
 }
