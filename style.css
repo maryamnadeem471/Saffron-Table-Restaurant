@@ -1,4 +1,4 @@
-```css
+
 /* Saffron Table — lightweight, mobile-first styles */
 
 :root {
@@ -666,4 +666,14 @@ h2 {
     animation-duration: .01ms !important;
   }
 }
-```
+.visit-details .button-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  visibility: visible;
+  opacity: 1;
+  width: fit-content;
+  max-width: 100%;
+  position: relative;
+  z-index: 2;
+}
